@@ -1,0 +1,49 @@
+# Web Framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# LLM
+google-generativeai>=0.5.0
+langchain-google-genai>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+alembic>=1.13.0
+
+# Cache
+redis>=5.0.0
+
+# Auth
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-dotenv>=1.0.0
+
+# Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# AI Security Tools
+# pyrit  # Microsoft's red team tool (optional)
+# garak  # Vulnerability scanner (optional)
+
+# Utilities
+httpx>=0.26.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+tqdm>=4.66.0
+
+# PDF Reports
+reportlab>=4.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.1.0
+httpx>=0.26.0  # For testing FastAPI
+
+# Development
+black>=24.0.0
+ruff>=0.2.0
+mypy>=1.8.0
